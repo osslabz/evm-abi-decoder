@@ -7,9 +7,7 @@
     <version>0.1.10-SNAPSHOT</version>
 
     <name>${project.groupId}:${project.artifactId}</name>
-    <description>Allows to decode raw input data from an EVM smart contract call (on Ethereum or a compatible chain like
-        Avalanche, BSC etc.) into a processable format obtained from the contract's ABi definition (JSON).
-    </description>
+    <description>Decoder for raw EVM transaction input and log events, driven by the contract's JSON ABI.</description>
     <url>https://github.com/osslabz/evm-abi-decoder</url>
 
     <properties>
