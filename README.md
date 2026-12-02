@@ -1,10 +1,10 @@
 EVM ABI Decoder
 ===============
-![GitHub](https://img.shields.io/github/license/osslabz/evm-abi-decoder)
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/osslabz/evm-abi-decoder/build-on-push.yml?branch=dev&label=build&logo=git)
-![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/osslabz/evm-abi-decoder/release.yml?branch=dev&label=perform-release&logo=semanticrelease)
+[![License](https://img.shields.io/github/license/osslabz/evm-abi-decoder)](LICENSE)
+[![Build](https://img.shields.io/github/actions/workflow/status/osslabz/evm-abi-decoder/build-on-push.yml?branch=dev&label=build&logo=git)](https://github.com/osslabz/evm-abi-decoder/actions/workflows/build-on-push.yml)
+[![Release](https://img.shields.io/github/actions/workflow/status/osslabz/evm-abi-decoder/release.yml?branch=dev&label=release&logo=semanticrelease)](https://github.com/osslabz/evm-abi-decoder/actions/workflows/release.yml)
 [![Reproducible Builds](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/jvm-repo-rebuild/reproducible-central/master/content/net/osslabz/evm-abi-decode/badge.json)](https://github.com/jvm-repo-rebuild/reproducible-central/blob/master/content/net/osslabz/evm-abi-decode/README.md)
-[![Maven Central](https://img.shields.io/maven-central/v/net.osslabz/evm-abi-decoder?label=Maven%20Central)](https://search.maven.org/artifact/net.osslabz/evm-abi-decoder)
+[![Maven Central](https://img.shields.io/maven-central/v/net.osslabz/evm-abi-decoder?label=Maven%20Central)](https://central.sonatype.com/artifact/net.osslabz/evm-abi-decoder)
 
 
 EVM ABI Decoder allows to decode raw input data from a EVM transaction (on Ethereum or a compatible chain like Avalanche, BSC etc.)
