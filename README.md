@@ -30,7 +30,7 @@ Maven
 <dependency>
     <groupId>net.osslabz</groupId>
     <artifactId>evm-abi-decoder</artifactId>
-    <version>0.1.6</version>
+    <version>0.1.9</version>
 </dependency>
 ```
 
