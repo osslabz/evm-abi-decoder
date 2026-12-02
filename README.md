@@ -83,3 +83,7 @@ DecodedFunctionCall event = uniswapv2Abi.decodeLogEvent(topics, data);
 ## Logging
 
 The library logs through slf4j-api and ships no binding. The application adds one.
+
+## License
+
+GNU General Public License v3.0, see [LICENSE](LICENSE).
